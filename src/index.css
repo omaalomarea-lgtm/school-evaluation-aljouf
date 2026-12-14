@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-body: 'IBM Plex Sans Arabic', 'Tajawal', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle scrollbars for small laptop viewports if needed inside slide body */
+.slide-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.slide-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.slide-scroll::-webkit-scrollbar-thumb {
+  background: rgba(4, 106, 56, 0.22);
+  border-radius: 9999px;
+}
+.dark .slide-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 6, 0.35);
+}
+
+/* Executive subtle geometric pattern */
+.bg-pattern-light {
+  background-color: #F8FAFC;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(4, 106, 56, 0.06) 0px, transparent 50%),
+    radial-gradient(at 85% 85%, rgba(217, 119, 6, 0.06) 0px, transparent 50%),
+    linear-gradient(135deg, #F8FAFC 0%, #F0FDF4 100%);
+}
+
+.bg-pattern-dark {
+  background-color: #062019;
+  background-image:
+    radial-gradient(at 15% 15%, rgba(6, 95, 70, 0.35) 0px, transparent 55%),
+    radial-gradient(at 85% 85%, rgba(217, 119, 6, 0.12) 0px, transparent 50%),
+    linear-gradient(135deg, #041611 0%, #062019 55%, #072920 100%);
+}
+
+/* Print / PDF Summary Styles */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body,
+  #root {
+    height: auto !important;
+    width: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

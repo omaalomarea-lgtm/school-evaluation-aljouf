@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/insightcard.tsx","./src/components/ministrylogo.tsx","./src/components/printsummary.tsx","./src/components/sliderenderer.tsx","./src/components/speakercontrols.tsx","./src/data/presentationdata.ts"],"version":"5.7.3"}

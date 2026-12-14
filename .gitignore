@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+*.log
+.DS_Store
+1.jpeg
+2.jpeg
+3.jpeg
+1.ogg
+2.ogg
